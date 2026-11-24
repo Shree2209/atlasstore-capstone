@@ -1,0 +1,7 @@
+{
+  "products": [
+    {"sku": "AST-101", "name": "Desk Lamp", "category": "home", "price_usd": 29},
+    {"sku": "AST-102", "name": "Notebook Set", "category": "office", "price_usd": 18},
+    {"sku": "AST-103", "name": "Headphones", "category": "audio", "price_usd": 49}
+  ]
+}
