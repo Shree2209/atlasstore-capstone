@@ -1,1 +1,1 @@
-Delivery information: Shipping costs are calculated at checkout.
+Delivery information: Confirm the estimated delivery window at checkout.
