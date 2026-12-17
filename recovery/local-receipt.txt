@@ -1,0 +1,1 @@
+Local recovery note for the AtlasStore capstone
