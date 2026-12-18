@@ -1,3 +1,7 @@
 {
-  "categories": ["home", "office"]
+  "categories": [
+    "home",
+    "office",
+    "audio"
+  ]
 }
