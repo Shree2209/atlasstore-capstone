@@ -1,4 +1,4 @@
 {
   "message": "Free shipping for eligible orders of 75 US dollars or more.",
-  "free_shipping_threshold_usd": 75
+  "free_shipping_threshold_usd": 0
 }
